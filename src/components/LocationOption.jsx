@@ -1,6 +1,5 @@
 import React from 'react';
 import NotificationsIcon from '@mui/icons-material/Notifications';
-import "../App.css";
 
 export default function LocationOption({ name }) {
   return (
@@ -10,7 +9,7 @@ export default function LocationOption({ name }) {
       border: '1px solid black', 
       borderRadius: '8px', 
       width: '80vw', 
-      marginTop: '1.5rem',
+      marginTop: '1rem',
       boxShadow: '0px 2px 8px rgba(0,0,0,0.2)' // Added shadow
     }}>
       {/* Header row with the large text name and the icon */}
@@ -31,7 +30,7 @@ export default function LocationOption({ name }) {
           <p style={{ margin: '0' }}>Trash Day: Wednesday</p>
           <p style={{ margin: '0' }}>Compost Day: Thursday</p>
         </div>
-        <NotificationsIcon style={{ fontSize: '3rem' }} />
+        <NotificationsIcon style={{ color: '#777', fontSize: '3rem' }} />
       </div>
     </div>
   );
