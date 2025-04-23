@@ -2,6 +2,8 @@
 ## Hosted on:
 https://muhammad-i-hasan.github.io/TrashTrack/
 
+## Done in collaboration with four other CPSC students, along with myself, working together to create this app
+
 ## If running app Locally:
 1. Pull the repository
 2. switch to dev_branch
@@ -24,7 +26,6 @@ Locate Depot - Gives users a map of all bottle depots in the area. The user can 
 Make a Waste Label - User can create their own waste labels by selecting items and printing the label
 
 Settings - User can change the language and enable dark mode, as well as disable notifications and other customizations
-
 
 ### Developed By:
  - Muhammad Hasan
